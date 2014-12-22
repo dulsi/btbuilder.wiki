@@ -4,6 +4,7 @@
 + Unknown items and identify skill
 + Street names
 + Create Item spell
++ More attack options for a monster than one melee and one special
 
 **Analysis of Spells from BT games**
 
