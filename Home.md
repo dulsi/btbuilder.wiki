@@ -5,6 +5,8 @@
 + Street names
 + Create Item spell
 + More attack options for a monster than one melee and one special
++ Multiple shop (mostly implemented)
++ Named flags instead of numbers.
 
 **Analysis of Spells from BT games**
 
