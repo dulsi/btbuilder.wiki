@@ -5,7 +5,7 @@
 + Street names
 + Create Item spell
 + More attack options for a monster than one melee and one special
-+ Multiple shop (mostly implemented)
++ ~~Multiple shop (mostly implemented)~~
 + Named flags instead of numbers.
 
 **Analysis of Spells from BT games**
@@ -13,19 +13,19 @@
 Here's as comprehensive a list as I can make for the BT1 spells - obviously I'm repeating several spells drifting and Methuselas mentioned. Note that a LOT of these you can get very close in BT Builder, but, just for completeness I included every spell you can't truly replicate exactly. For cases of spells that were actually "broken" in BT1 (like FEAR), I went with what the description said they should do, not what they actually did in the game.
 
 Conjurer:
-+ SOSH - Would need a "caster only" target option.
++ ~~SOSH - Would need a "caster only" target option.~~
 + TRZP - As implimented, trap destruction has a range of 0 (i.e. as long as the effect is active, you are immune to traps you "step on" - that and you can disarm traps on chests). In BT1 this spell disarmed all traps within 30' of the direction you were facing.
 + BASK (?) - I don't know if this one actually increased your damage. The description implies it did, but I don't know if it did in game. In BT Builder you can give a boost to hit, but not an "extra damage" effect.
 + MAST - Like drifting said, you need a "skip turn" effect for this one.
 + WROV (?) - Same deal as BASK; *assuming* this made you do more damage in addition to hitting better, then you can't do the "more damage" part yet.
-+ APAR - No teleportation effect available yet.
++ ~~APAR - No teleportation effect available yet.~~
 
 Magician:
-+ VOPL - No extra damage effect yet.
++ ~~VOPL - No extra damage effect yet.~~
 + AIAR - Same as SOSH.
 + SCSI - There *is* a scry sight effect, but it creates a map. There is currently no effect that just lists you coordinates and dungeon level.
-+ HOWA - Can't make spells specific to a monster type.
-+ MAGA - Same as VOPL.
++ ~~HOWA - Can't make spells specific to a monster type.~~
++ ~~MAGA - Same as VOPL.~~
 + AREN - The BTCS/BT Builder version of Scry Site is kind of a "pseudo" version of the BT1-3 detection spells. But to really get this working the way it does in the BT games, you really need a way to specify a flag on a special and then have an Effect called "detect flag" that will tell you when any special with that type of "flag" is within 30' of the direction you are facing (I'll point out "detect flag" would also need to have a customized message as one of its inputs: e.g. "detect: stair" plays "Stairs near..." while "detect: anti-magic" plays "Your spells waver..." or something).
 + OGST - Same as VOPL, although I'm not totally sure this spell actually increased your damage in BT1; it just says it does.
 
@@ -33,7 +33,7 @@ Sorcerer:
 + LOTR - Same issue as AREN.
 + HYIM - Same issue as MAST.
 + FEAR - The same says it reduces the target's damage which can't be done right now. This is kind of a nitpick, though, since technically FEAR in BT1 actually made it easier for monster to hit you and had no effect on damage.
-+ VANI - No option for "caster only" spells.
++ ~~VANI - No option for "caster only" spells.~~
 + SESI - Same issue as AREN.
 + CURS - Same issue as FEAR (although it never did what its description said anyway).
 + DIIL - This one is a *real* nitpick. You can make an almost perfect copy of this in BT Builder, except, technically, the 'doppelganger' attack in BT1 and 2 isn't implemented in BT Builder so naturally there's no way to make this spell 'reveal' one either...
@@ -42,22 +42,22 @@ Sorcerer:
 
 Wizard:
 + SUDE - Can't randomly select between 2 possible monsters. (I'll note this is specific to BT1. In BT2 and 3, summon spells only summon one type of thing, just like in BT Builder.)
-+ REDE - Same issue as HOWA.
-+ DEBA - Same issue as HOWA.
++ ~~REDE - Same issue as HOWA.~~
++ ~~DEBA - Same issue as HOWA.~~
 + SUPH - Same issue as SUDE.
 + ANDE - Where to begin? I'd argue this one would probably be very thorny to implement in BT Builder. You'd need "single target: party only", some way to only get it to work on dead characters, get it to revive them as possessed, and somehow make it so that they still only attack your foes in spite of the whole possession thing.
-+ DMST - Same issue as HOWA.
++ ~~DMST - Same issue as HOWA.~~
 + SPSP - Same issue as SUDE.
 + GRSU - Same issue as SUDE (and the only demon-summoning spell that has a chance of summoning more than one type of creature).
 
 Looking through the list, you can then put together a list of the 'effects' you need to implement these spells in their BT1 forms:
 
-1. Adding 'caster only' and 'party only' as potential target options.
-2. A damage boost effect (of the XdY+Z variety most likely).
+1. ~~Adding 'caster only' and 'party only' as potential target options.~~
+2. ~~A damage boost effect (of the XdY+Z variety most likely).~~
 3. A display coordinates effect.
-4. The ability to flag monsters as a certain 'class' and have the spell only affect monsters with certain class tags (one or more).
+4. ~~The ability to flag monsters as a certain 'class' and have the spell only affect monsters with certain class tags (one or more).~~
 5. The ability to assign 'type' flags to specials, and then have a spell effect that displays when a special with that type of flag is within 30' (in the direction the party is facing).
-5. A teleportation effect.
+5. ~~A teleportation effect.~~
 6. Add a range to trap destruction (in the direction the party is facing).
 7. A 'skip turn' effect.
 8. All of that jazz under 'Animate Dead.'
@@ -76,7 +76,7 @@ Conjurer:
 + APAR - Technically, you'd need to add a "menu-based teleport" to what the spell does in BT1 and a way to tell a spell to do one thing if cast outdoors and something else if cast indoors.
 
 Magician:
-+ STTO - Since you now cannot 'stone' something made of stone, you'd need a "only affect things *without* this flag" condition. Well, okay, that's the easiest way from the module builder's point of view. Spells only affecting monsters 'tagged' as a certain class would work here too, but you'd have to tag every monster that isn't made of stone as 'Not Stone' and have the spell affect all 'Not stone' monsters (instead of specifying that the spell doesn't affect things flagged as 'Stone').
++ ~~STTO - Since you now cannot 'stone' something made of stone, you'd need a "only affect things *without* this flag" condition. Well, okay, that's the easiest way from the module builder's point of view. Spells only affecting monsters 'tagged' as a certain class would work here too, but you'd have to tag every monster that isn't made of stone as 'Not Stone' and have the spell affect all 'Not stone' monsters (instead of specifying that the spell doesn't affect things flagged as 'Stone').~~
 + SASP - You'd need a teleport effect (and not APAR's generic one - you'd need a 'teleport specifically to these coordinates' effect), and a 'remove X gold from the party effect' (likely set to whatever the gold cap is). Finally, you'd need a '% chance spell does nothing' effect.
 
 Sorcerer:
