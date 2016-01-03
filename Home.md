@@ -26,19 +26,19 @@ Magician:
 + SCSI - There *is* a scry sight effect, but it creates a map. There is currently no effect that just lists you coordinates and dungeon level.
 + ~~HOWA - Can't make spells specific to a monster type.~~
 + ~~MAGA - Same as VOPL.~~
-+ AREN - The BTCS/BT Builder version of Scry Site is kind of a "pseudo" version of the BT1-3 detection spells. But to really get this working the way it does in the BT games, you really need a way to specify a flag on a special and then have an Effect called "detect flag" that will tell you when any special with that type of "flag" is within 30' of the direction you are facing (I'll point out "detect flag" would also need to have a customized message as one of its inputs: e.g. "detect: stair" plays "Stairs near..." while "detect: anti-magic" plays "Your spells waver..." or something).
++ ~~AREN - The BTCS/BT Builder version of Scry Site is kind of a "pseudo" version of the BT1-3 detection spells. But to really get this working the way it does in the BT games, you really need a way to specify a flag on a special and then have an Effect called "detect flag" that will tell you when any special with that type of "flag" is within 30' of the direction you are facing (I'll point out "detect flag" would also need to have a customized message as one of its inputs: e.g. "detect: stair" plays "Stairs near..." while "detect: anti-magic" plays "Your spells waver..." or something).~~
 + ~~OGST - Same as VOPL, although I'm not totally sure this spell actually increased your damage in BT1; it just says it does.~~
 
 Sorcerer:
-+ LOTR - Same issue as AREN.
++ ~~LOTR - Same issue as AREN.~~
 + ~~HYIM - Same issue as MAST.~~
 + ~~FEAR - The same says it reduces the target's damage which can't be done right now. This is kind of a nitpick, though, since technically FEAR in BT1 actually made it easier for monster to hit you and had no effect on damage.~~
 + ~~VANI - No option for "caster only" spells.~~
-+ SESI - Same issue as AREN.
++ ~~SESI - Same issue as AREN.~~
 + ~~CURS - Same issue as FEAR (although it never did what its description said anyway).~~
 + DIIL - This one is a *real* nitpick. You can make an almost perfect copy of this in BT Builder, except, technically, the 'doppelganger' attack in BT1 and 2 isn't implemented in BT Builder so naturally there's no way to make this spell 'reveal' one either...
 + MIWP - You can't limit a spell to "single target: party only". There are several other spells that in BT1 were technically also "party only" that in BT Builder you *could* cast on a monster - but I'd argue this is one where the intended purpose of the spell is counter to being able to cast it on monsters.
-+ SOSI - Same issue as AREN.
++ ~~SOSI - Same issue as AREN.~~
 
 Wizard:
 + SUDE - Can't randomly select between 2 possible monsters. (I'll note this is specific to BT1. In BT2 and 3, summon spells only summon one type of thing, just like in BT Builder.)
