@@ -15,9 +15,9 @@ Here's as comprehensive a list as I can make for the BT1 spells - obviously I'm 
 Conjurer:
 + ~~SOSH - Would need a "caster only" target option.~~
 + TRZP - As implimented, trap destruction has a range of 0 (i.e. as long as the effect is active, you are immune to traps you "step on" - that and you can disarm traps on chests). In BT1 this spell disarmed all traps within 30' of the direction you were facing.
-+ BASK (?) - I don't know if this one actually increased your damage. The description implies it did, but I don't know if it did in game. In BT Builder you can give a boost to hit, but not an "extra damage" effect.
-+ MAST - Like drifting said, you need a "skip turn" effect for this one.
-+ WROV (?) - Same deal as BASK; *assuming* this made you do more damage in addition to hitting better, then you can't do the "more damage" part yet.
++ ~~BASK (?) - I don't know if this one actually increased your damage. The description implies it did, but I don't know if it did in game. In BT Builder you can give a boost to hit, but not an "extra damage" effect.~~
++ ~~MAST - Like drifting said, you need a "skip turn" effect for this one.~~ (Use one turn paralyze.)
++ ~~WROV (?) - Same deal as BASK; *assuming* this made you do more damage in addition to hitting better, then you can't do the "more damage" part yet.~~
 + ~~APAR - No teleportation effect available yet.~~
 
 Magician:
@@ -27,15 +27,15 @@ Magician:
 + ~~HOWA - Can't make spells specific to a monster type.~~
 + ~~MAGA - Same as VOPL.~~
 + AREN - The BTCS/BT Builder version of Scry Site is kind of a "pseudo" version of the BT1-3 detection spells. But to really get this working the way it does in the BT games, you really need a way to specify a flag on a special and then have an Effect called "detect flag" that will tell you when any special with that type of "flag" is within 30' of the direction you are facing (I'll point out "detect flag" would also need to have a customized message as one of its inputs: e.g. "detect: stair" plays "Stairs near..." while "detect: anti-magic" plays "Your spells waver..." or something).
-+ OGST - Same as VOPL, although I'm not totally sure this spell actually increased your damage in BT1; it just says it does.
++ ~~OGST - Same as VOPL, although I'm not totally sure this spell actually increased your damage in BT1; it just says it does.~~
 
 Sorcerer:
 + LOTR - Same issue as AREN.
-+ HYIM - Same issue as MAST.
-+ FEAR - The same says it reduces the target's damage which can't be done right now. This is kind of a nitpick, though, since technically FEAR in BT1 actually made it easier for monster to hit you and had no effect on damage.
++ ~~HYIM - Same issue as MAST.~~
++ ~~FEAR - The same says it reduces the target's damage which can't be done right now. This is kind of a nitpick, though, since technically FEAR in BT1 actually made it easier for monster to hit you and had no effect on damage.~~
 + ~~VANI - No option for "caster only" spells.~~
 + SESI - Same issue as AREN.
-+ CURS - Same issue as FEAR (although it never did what its description said anyway).
++ ~~CURS - Same issue as FEAR (although it never did what its description said anyway).~~
 + DIIL - This one is a *real* nitpick. You can make an almost perfect copy of this in BT Builder, except, technically, the 'doppelganger' attack in BT1 and 2 isn't implemented in BT Builder so naturally there's no way to make this spell 'reveal' one either...
 + MIWP - You can't limit a spell to "single target: party only". There are several other spells that in BT1 were technically also "party only" that in BT Builder you *could* cast on a monster - but I'd argue this is one where the intended purpose of the spell is counter to being able to cast it on monsters.
 + SOSI - Same issue as AREN.
@@ -56,10 +56,10 @@ Looking through the list, you can then put together a list of the 'effects' you 
 2. ~~A damage boost effect (of the XdY+Z variety most likely).~~
 3. A display coordinates effect.
 4. ~~The ability to flag monsters as a certain 'class' and have the spell only affect monsters with certain class tags (one or more).~~
-5. The ability to assign 'type' flags to specials, and then have a spell effect that displays when a special with that type of flag is within 30' (in the direction the party is facing).
+5. ~~The ability to assign 'type' flags to specials, and then have a spell effect that displays when a special with that type of flag is within 30' (in the direction the party is facing).~~
 5. ~~A teleportation effect.~~
 6. Add a range to trap destruction (in the direction the party is facing).
-7. A 'skip turn' effect.
+7. ~~A 'skip turn' effect.~~
 8. All of that jazz under 'Animate Dead.'
 
 And last but not least (and specific only to BT1): The ability of certain summon spells to select from a list of 2-3 creatures.
@@ -84,7 +84,7 @@ Sorcerer:
 + ZZGO - Oh geez. You need a way to specify "do these effects in combat and these when not in combat." You need a menu-based teleport effect. A "turn illusions real" effect. And the ability to specify separate targets for separate effects in a single spell.
 
 Archmage:
-+ HAFO - You need a 'skip turn' effect.
++ ~~HAFO - You need a 'skip turn' effect.~~ (Use one turn paralyze.)
 + BASP - *Really* nitpicking, but to get this *exactly* like in BT2, you actually need to be able to have different durations for different effects in a single spell (or, alternately, an Effect that is "Cast this other spell"). Technically the GRRE component is long duration, and everything else is indefinite.
 + CAMR - You need a 'calm hostile monster in party' effect and the aforementioned "% chance spell does nothing" effect.
 
